@@ -1,0 +1,13 @@
+{
+  "name": "ai-content-publishing-workflow (placeholder)",
+  "note": "Replace this file with your exported Make.com blueprint JSON. This placeholder documents the expected modules: Google Sheets (list rows), Google Docs (get content), OpenAI (excerpt), OpenAI (HTML), WordPress (create post), Slack (webhook).",
+  "expected_modules": [
+    "Google Sheets: Search/Read Rows",
+    "Google Docs: Get Document Content",
+    "OpenAI: Chat Completions for Excerpt",
+    "OpenAI: Chat Completions for HTML",
+    "Tools: Text/Regex for slug",
+    "WordPress: Create Post via REST API",
+    "Slack: Incoming Webhook (optional)"
+  ]
+}
